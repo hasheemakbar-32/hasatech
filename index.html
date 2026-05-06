@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hasaTech — Cybersecurity & Programming Expert Guidance</title>
+    <meta name="description" content="Master Cyber Security & Programming with hasaTech. Expert help with SEED Labs, CTFs, Penetration Testing, Programming (Python, C, C++, C#), and Final Year Projects.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>hasa<span class="logo-highlight">Tech</span><span class="logo-bracket">/&gt;</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#seed-labs" class="nav-link">SEED Labs</a></li>
+                <li><a href="#ctf" class="nav-link">CTF</a></li>
+                <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link cta-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-shield-halved"></i>
+                <span>Trusted Cybersecurity Education Partner</span>
+            </div>
+            <h1 class="hero-title">
+                Master <span class="gradient-text">Cyber Security</span> &amp; Programming with <span class="gradient-text">Expert Guidance</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="typing-wrapper">
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </span>
+            </p>
+            <p class="hero-description">
+                Get professional help with SEED Labs, CTF challenges, penetration testing assignments, programming tasks, and final year projects — delivered fast and affordably.
+            </p>
+            <div class="hero-actions">
+                <a href="https://wa.me/923131860163?text=Hi%20hasaTech!%20I%20need%20help%20with%20cybersecurity%20/%20programming%20assignments." class="btn btn-primary" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                </a>
+                <a href="#services" class="btn btn-outline">
+                    <i class="fas fa-arrow-down"></i> Explore Services
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Projects Done</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="350">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Happy Students</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="terminal-dot red"></span>
+                    <span class="terminal-dot yellow"></span>
+                    <span class="terminal-dot green"></span>
+                    <span class="terminal-title">hasatech@kali:~</span>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-line"><span class="prompt">$</span> <span class="cmd">nmap -sV -A target.com</span></div>
+                    <div class="terminal-line output">Starting Nmap scan...</div>
+                    <div class="terminal-line output">PORT    STATE SERVICE  VERSION</div>
+                    <div class="terminal-line output success">22/tcp  open  ssh      OpenSSH 8.9</div>
+                    <div class="terminal-line output success">80/tcp  open  http     Apache 2.4</div>
+                    <div class="terminal-line output warning">443/tcp open  https    nginx 1.18</div>
+                    <div class="terminal-line"><span class="prompt">$</span> <span class="cmd">python3 exploit.py --target 10.0.2.4</span></div>
+                    <div class="terminal-line output success">[+] Shell obtained! Access granted.</div>
+                    <div class="terminal-line"><span class="prompt">$</span> <span class="cmd blink">_</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag"><i class="fas fa-code"></i> What We Offer</span>
+                <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">Comprehensive cybersecurity and programming assistance tailored for students and professionals.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-animate>
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-bug"></i></div>
+                    <h3>Cybersecurity Labs Help</h3>
+                    <p>Expert assistance with SEED Labs — Buffer Overflow, Packet Sniffing, MITM attacks, DNS exploits, and more.</p>
+                    <div class="card-tags">
+                        <span>SEED Labs</span><span>Buffer Overflow</span><span>Sniffing</span><span>MITM</span>
+                    </div>
+                </div>
+                <div class="service-card" data-animate>
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-crosshairs"></i></div>
+                    <h3>Penetration Testing</h3>
+                    <p>Full support with penetration testing assignments — recon, scanning, exploitation, and professional reporting.</p>
+                    <div class="card-tags">
+                        <span>Nmap</span><span>Metasploit</span><span>Burp Suite</span><span>Reports</span>
+                    </div>
+                </div>
+                <div class="service-card" data-animate>
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-flag"></i></div>
+                    <h3>CTF Challenges Guidance</h3>
+                    <p>Guided walkthroughs for Capture The Flag competitions — web exploitation, crypto, reverse engineering, forensics.</p>
+                    <div class="card-tags">
+                        <span>Web</span><span>Crypto</span><span>RE</span><span>Forensics</span>
+                    </div>
+                </div>
+                <div class="service-card" data-animate>
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Programming Help</h3>
+                    <p>Code assistance in Python, C, C++, C# — from simple assignments to complex data structures and algorithms.</p>
+                    <div class="card-tags">
+                        <span>Python</span><span>C</span><span>C++</span><span>C#</span>
+                    </div>
+                </div>
+                <div class="service-card" data-animate>
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Final Year Projects</h3>
+                    <p>End-to-end FYP support — topic selection, proposal writing, development, documentation, and presentation prep.</p>
+                    <div class="card-tags">
+                        <span>FYP</span><span>Research</span><span>Docs</span><span>Presentation</span>
+                    </div>
+                </div>
+                <div class="service-card" data-animate>
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-shield-virus"></i></div>
+                    <h3>Bug Bounty & Web Security</h3>
+                    <p>Learn real-world bug bounty hunting — XSS, SQL Injection, CSRF, IDOR, SSRF, and responsible disclosure.</p>
+                    <div class="card-tags">
+                        <span>XSS</span><span>SQLi</span><span>CSRF</span><span>SSRF</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEED Labs Section -->
+    <section class="section seed-labs" id="seed-labs">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag"><i class="fas fa-flask"></i> Lab Expertise</span>
+                <h2 class="section-title">SEED Labs <span class="gradient-text">Mastery</span></h2>
+                <p class="section-subtitle">Complete hands-on assistance with Syracuse University's SEED Labs — the industry standard for cybersecurity education.</p>
+            </div>
+            <div class="labs-grid">
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">01</div>
+                    <div class="lab-icon"><i class="fas fa-memory"></i></div>
+                    <div class="lab-content">
+                        <h3>Buffer Overflow Lab</h3>
+                        <p>Master stack-based and heap-based buffer overflow attacks. Learn shellcode injection, return-to-libc, and ASLR/DEP bypass techniques.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty hard">Advanced</span></div>
+                </div>
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">02</div>
+                    <div class="lab-icon"><i class="fas fa-network-wired"></i></div>
+                    <div class="lab-content">
+                        <h3>Packet Sniffing & Spoofing Lab</h3>
+                        <p>Use Scapy and raw sockets to sniff network packets, craft spoofed packets, and understand network protocol vulnerabilities.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty medium">Intermediate</span></div>
+                </div>
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">03</div>
+                    <div class="lab-icon"><i class="fas fa-globe"></i></div>
+                    <div class="lab-content">
+                        <h3>TCP/IP Attack Lab</h3>
+                        <p>Explore TCP SYN flooding, TCP RST attacks, session hijacking, and reverse shell techniques on live network environments.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty hard">Advanced</span></div>
+                </div>
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">04</div>
+                    <div class="lab-icon"><i class="fas fa-server"></i></div>
+                    <div class="lab-content">
+                        <h3>DNS Attack Lab</h3>
+                        <p>Perform DNS cache poisoning, remote DNS attacks (Kaminsky attack), and understand DNSSEC protections and bypasses.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty hard">Advanced</span></div>
+                </div>
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">05</div>
+                    <div class="lab-icon"><i class="fas fa-code"></i></div>
+                    <div class="lab-content">
+                        <h3>Web Security Lab</h3>
+                        <p>Hands-on XSS (stored, reflected, DOM-based), CSRF token bypass, SQL injection (union, blind, time-based), and defense strategies.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty medium">Intermediate</span></div>
+                </div>
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">06</div>
+                    <div class="lab-icon"><i class="fas fa-user-secret"></i></div>
+                    <div class="lab-content">
+                        <h3>MITM Attack Lab</h3>
+                        <p>Execute Man-in-the-Middle attacks using ARP spoofing and DNS manipulation. Intercept, modify, and replay network traffic.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty medium">Intermediate</span></div>
+                </div>
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">07</div>
+                    <div class="lab-icon"><i class="fas fa-fire-flame-curved"></i></div>
+                    <div class="lab-content">
+                        <h3>Firewall & IDS (Snort) Lab</h3>
+                        <p>Configure iptables firewall rules, set up Snort IDS for intrusion detection, and write custom alert rules for threat monitoring.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty medium">Intermediate</span></div>
+                </div>
+                <div class="lab-card" data-animate>
+                    <div class="lab-number">08</div>
+                    <div class="lab-icon"><i class="fas fa-key"></i></div>
+                    <div class="lab-content">
+                        <h3>Crypto Lab</h3>
+                        <p>Explore hash functions, collision attacks, preimage attacks, and understand encryption/decryption with OpenSSL and Python.</p>
+                    </div>
+                    <div class="lab-difficulty"><span class="difficulty medium">Intermediate</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTF Section -->
+    <section class="section ctf-section" id="ctf">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag"><i class="fas fa-flag-checkered"></i> Compete & Learn</span>
+                <h2 class="section-title">Capture The <span class="gradient-text">Flag</span></h2>
+                <p class="section-subtitle">CTFs are cybersecurity competitions where you solve challenges to find hidden "flags." They're the best way to build real-world hacking skills.</p>
+            </div>
+            <div class="ctf-layout">
+                <div class="ctf-categories" data-animate>
+                    <h3 class="ctf-heading"><i class="fas fa-layer-group"></i> CTF Categories We Cover</h3>
+                    <div class="category-list">
+                        <div class="category-item">
+                            <div class="cat-icon"><i class="fas fa-globe"></i></div>
+                            <div class="cat-info">
+                                <h4>Web Exploitation</h4>
+                                <p>SQL Injection, XSS, SSRF, authentication bypass, insecure deserialization, and more web-based attack vectors.</p>
+                            </div>
+                        </div>
+                        <div class="category-item">
+                            <div class="cat-icon"><i class="fas fa-lock"></i></div>
+                            <div class="cat-info">
+                                <h4>Cryptography</h4>
+                                <p>RSA attacks, AES weakness exploitation, hash cracking, classical ciphers, and elliptic curve challenges.</p>
+                            </div>
+                        </div>
+                        <div class="category-item">
+                            <div class="cat-icon"><i class="fas fa-microchip"></i></div>
+                            <div class="cat-info">
+                                <h4>Binary Exploitation</h4>
+                                <p>Stack/heap overflows, format string bugs, ROP chains, shellcoding, and modern mitigation bypass techniques.</p>
+                            </div>
+                        </div>
+                        <div class="category-item">
+                            <div class="cat-icon"><i class="fas fa-gears"></i></div>
+                            <div class="cat-info">
+                                <h4>Reverse Engineering</h4>
+                                <p>Static and dynamic analysis with IDA Pro, Ghidra, GDB. Decompile binaries, patch executables, and crack keygens.</p>
+                            </div>
+                        </div>
+                        <div class="category-item">
+                            <div class="cat-icon"><i class="fas fa-magnifying-glass"></i></div>
+                            <div class="cat-info">
+                                <h4>Forensics</h4>
+                                <p>Disk forensics, memory analysis with Volatility, network capture analysis, steganography, and evidence recovery.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ctf-platforms" data-animate>
+                    <h3 class="ctf-heading"><i class="fas fa-desktop"></i> Platforms We Work With</h3>
+                    <div class="platform-cards">
+                        <div class="platform-card">
+                            <div class="platform-icon htb"><i class="fas fa-cube"></i></div>
+                            <h4>Hack The Box</h4>
+                            <p>Machine walkthroughs, challenges, and Pro Labs assistance.</p>
+                        </div>
+                        <div class="platform-card">
+                            <div class="platform-icon thm"><i class="fas fa-road"></i></div>
+                            <h4>TryHackMe</h4>
+                            <p>Learning paths, rooms, and guided challenge completion.</p>
+                        </div>
+                        <div class="platform-card">
+                            <div class="platform-icon ps"><i class="fas fa-spider"></i></div>
+                            <h4>PortSwigger Labs</h4>
+                            <p>Web Security Academy labs — from Apprentice to Expert level.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-us" id="why-us">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag"><i class="fas fa-star"></i> Our Edge</span>
+                <h2 class="section-title">Why Choose <span class="gradient-text">hasaTech</span></h2>
+                <p class="section-subtitle">We don't just complete assignments — we teach you the concepts behind every exploit and every line of code.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card" data-animate>
+                    <div class="why-icon"><i class="fas fa-user-shield"></i></div>
+                    <h3>Real-World Experience</h3>
+                    <p>Our team consists of active cybersecurity practitioners with hands-on experience in penetration testing and security research.</p>
+                </div>
+                <div class="why-card" data-animate>
+                    <div class="why-icon"><i class="fas fa-list-check"></i></div>
+                    <h3>Step-by-Step Guidance</h3>
+                    <p>We don't just give answers — we walk you through the process so you actually understand and can replicate the work.</p>
+                </div>
+                <div class="why-card" data-animate>
+                    <div class="why-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Tight deadlines? No problem. We prioritize urgent requests and deliver quality work on time, every time.</p>
+                </div>
+                <div class="why-card" data-animate>
+                    <div class="why-icon"><i class="fas fa-tags"></i></div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Student-friendly pricing with no hidden costs. Get premium-quality help that fits your budget.</p>
+                </div>
+                <div class="why-card" data-animate>
+                    <div class="why-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp Support</h3>
+                    <p>Instant communication via WhatsApp. Ask questions, share files, get updates — all in one convenient chat.</p>
+                </div>
+                <div class="why-card" data-animate>
+                    <div class="why-icon"><i class="fas fa-clock"></i></div>
+                    <h3>24/7 Availability</h3>
+                    <p>We're available around the clock to help you meet your deadlines, no matter what timezone you're in.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag"><i class="fas fa-quote-left"></i> Student Reviews</span>
+                <h2 class="section-title">What Students <span class="gradient-text">Say</span></h2>
+                <p class="section-subtitle">Don't just take our word for it — hear from students who aced their assignments with our help.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-animate>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I was completely stuck on the Buffer Overflow SEED Lab. hasaTech not only completed it but explained every step. I got full marks and actually understood the exploit. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div class="author-info">
+                            <h4>Ahmed K.</h4>
+                            <span>BS Cybersecurity — FAST University</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"My FYP was a network intrusion detection system and I had no idea where to start. hasaTech helped with the entire thing — proposal, code, documentation. Submitted on time, got an A."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SF</div>
+                        <div class="author-info">
+                            <h4>Sara F.</h4>
+                            <span>BS Computer Science — COMSATS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+                    </div>
+                    <p class="testimonial-text">"Needed help with 3 TryHackMe rooms and a PortSwigger SQL injection lab — all due in 2 days. They delivered everything on time with detailed explanations. Absolute lifesavers!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Muhammad R.</h4>
+                            <span>MS Information Security — NUST</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I've been using hasaTech for C++ and Python assignments throughout my semester. The code quality is excellent, well-commented, and always passes the autograder. Best service out there."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ZH</div>
+                        <div class="author-info">
+                            <h4>Zainab H.</h4>
+                            <span>BS Software Engineering — UET</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper" data-animate>
+                <div class="contact-info">
+                    <span class="section-tag"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+                    <h2 class="section-title">Ready to <span class="gradient-text">Get Started?</span></h2>
+                    <p>Contact us on WhatsApp for instant assistance with your assignments, labs, projects, or any cybersecurity & programming help.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <span>+92 313 186 0163</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Availability</h4>
+                                <span>24/7 — Any Timezone</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-bolt"></i>
+                            <div>
+                                <h4>Response Time</h4>
+                                <span>Usually within 30 minutes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <div class="cta-card">
+                        <div class="cta-icon"><i class="fab fa-whatsapp"></i></div>
+                        <h3>Message Us Now</h3>
+                        <p>Click below to start a WhatsApp conversation. Send us your assignment details and we'll get back to you instantly.</p>
+                        <a href="https://wa.me/923131860163?text=Hi%20hasaTech!%20I%20need%20help%20with%20cybersecurity%20/%20programming%20assignments." class="btn btn-whatsapp" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                        <div class="cta-message">
+                            <small><i class="fas fa-info-circle"></i> Contact for Assignments, Labs, Projects Help</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-bracket">&lt;</span>hasa<span class="logo-highlight">Tech</span><span class="logo-bracket">/&gt;</span>
+                    </a>
+                    <p>Your trusted partner for cybersecurity education, programming assistance, and academic project support.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/923131860163" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">SEED Labs Help</a></li>
+                        <li><a href="#services">Penetration Testing</a></li>
+                        <li><a href="#ctf">CTF Guidance</a></li>
+                        <li><a href="#services">Programming Help</a></li>
+                        <li><a href="#services">FYP Support</a></li>
+                        <li><a href="#services">Bug Bounty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#seed-labs">SEED Labs</a></li>
+                        <li><a href="#ctf">CTF Challenges</a></li>
+                        <li><a href="#why-us">Why Choose Us</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="https://wa.me/923131860163" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +92 313 186 0163</a></li>
+                        <li><a href="#contact"><i class="fas fa-paper-plane"></i> Get a Quote</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> 24/7 Available</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 hasaTech. All rights reserved. Built for cybersecurity students, by cybersecurity experts.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923131860163?text=Hi%20hasaTech!%20I%20need%20help%20with%20cybersecurity%20/%20programming%20assignments." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" id="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
